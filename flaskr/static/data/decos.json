@@ -1,0 +1,4304 @@
+[
+  {
+    "name": "attack-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "attack-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Attack Boost",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "attack-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Attack Boost",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "furor-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Resentment",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "counterattack-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Adrenaline Rush",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardian-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardian-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "guardian-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "guardianblaze-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardianstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardianfrost-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardianbolt-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardiandragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardianhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "guardianironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Offensive Guard",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flawless-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Peak Performance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "counter-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Counterstrike",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "expert-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "expert-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Critical Eye",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "expert-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Eye",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "critical-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Critical Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "critical-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Critical Boost",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "critical-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Boost",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "tenderizer-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Weakness Exploit",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "draw-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "draw-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Critical Draw",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "draw-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Draw",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "mighty-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Maximum Might",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blaze-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blaze-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "blaze-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "blazeguardian-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Offensive Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazecrit-elem-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Critical Element",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazehandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazerzr-sharp-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Razor Sharp",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazeprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazeopener-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Opening Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazebandolier-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Tetrad Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazefocus-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Focus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazeenhancer-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Power Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazeko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazequickswitch-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Rapid Morph",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazeironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blazeshield-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Fire Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "stream-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "stream-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "stream-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "streamguardian-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Offensive Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamcrit-elem-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Critical Element",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamrzr-sharp-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Razor Sharp",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamopener-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Opening Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streambandolier-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Tetrad Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamfocus-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Focus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamenhancer-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Power Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamquickswitch-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Rapid Morph",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "streamshield-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Water Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frost-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frost-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "frost-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "frostguardian-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Offensive Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostcrit-elem-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Critical Element",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frosthandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostrzr-sharp-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Razor Sharp",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostopener-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Opening Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostbandolier-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Tetrad Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostfocus-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Focus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostenhancer-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Power Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostquickswitch-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Rapid Morph",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "frostshield-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ice Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bolt-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bolt-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "bolt-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "boltguardian-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Offensive Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltcrit-elem-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Critical Element",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bolthandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltrzr-sharp-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Razor Sharp",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltopener-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Opening Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltbandolier-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Tetrad Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltfocus-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Focus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltenhancer-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Power Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltquickswitch-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Rapid Morph",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltironwall-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "boltshield-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Thunder Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragon-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragon-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "dragon-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "dragonguardian-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Offensive Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragoncrit-elem-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Critical Element",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonrzr-sharp-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Razor Sharp",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonopener-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Opening Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonbandolier-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Tetrad Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonfocus-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Focus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonenhancer-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Power Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonquickswitch-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Rapid Morph",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragonshield-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Dragon Attack",
+        "level": 3
+      },
+      {
+        "name": "Guard Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "venom-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Poison Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "venom-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Poison Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "venom-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "paralyzer-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Paralysis Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "paralyzer-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Paralysis Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "paralyzer-jwl-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Paralysis Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "sleep-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Sleep Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sleep-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Sleep Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "sleep-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Sleep Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "blast-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Blast Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blast-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Blast Attack",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "blast-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Blast Attack",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "crit-element-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-element-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "crit-elem-jwl-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "crit-elemblaze-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elemstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elemfrost-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elembolt-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elemdragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elemhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elementprecise-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elemko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-elemironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Element",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-status-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-status-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "crit-stat-jwl-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "crit-stathandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-statprecise-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-statusko-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "crit-statironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Critical Status",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Charge Master",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Charge Master",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "charge-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Master",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "chargehandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Master",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "chargeko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Master",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "handicraft-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "handicraft-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Handicraft",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "handicraft-jwl-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Handicraft",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "razor-sharp-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "razor-sharp-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharp-jwl-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharpblaze-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharpstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharpfrost-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharpbolt-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharpdragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharphandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "razor-sharpko-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "rzr-sharpironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Razor Sharp",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sharp-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Protective Polish",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sharp-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Protective Polish",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "sharp-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Protective Polish",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "minds-eye-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Mind's Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "minds-eye-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Mind's Eye",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "minds-eye-jwl-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Mind's Eye",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "blunt-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Bludgeoner",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blunt-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Bludgeoner",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "blunt-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Bludgeoner",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "mastery-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Master's Touch",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "forceshot-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Normal Shots",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "pierce-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Piercing Shots",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "spread-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Spread/Power Shots",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "precise-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "precise-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Ballistics",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "precise-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Ballistics",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "salvo-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Fire Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "opener-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "opener-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "opener-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "openerblaze-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "openerstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "openerfrost-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "openerbolt-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "openerdragon-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "openerprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "openerironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Opening Shot",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolier-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolier-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "bandolier-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "bandolierblaze-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolierstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolierfrost-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolierbolt-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolierdragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolierprecise-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bandolierironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Tetrad Shot",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "trueshot-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Special Ammo Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "trueshot-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Special Ammo Boost",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "poisoncoat-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Poison Functionality",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "paracoat-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Para Functionality",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sleepcoat-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Sleep Functionality",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "blastcoat-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Blast Functionality",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "draincoat-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Exhaust Functionality",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "defense-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Defense Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "protection-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Divine Blessing",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "fire-res-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Fire Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "water-res-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Water Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "thunder-res-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Thunder Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ice-res-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Ice Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dragon-res-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Dragon Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "antidote-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Poison Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "antipara-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Paralysis Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "pep-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Sleep Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "def-lock-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Iron Skin",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "steadfast-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Stun Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "suture-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Bleeding Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "escape-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Bind Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "antiblast-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Blast Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "perfume-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Stench Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "adapt-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Adaptability",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "medicine-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Recovery Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "recovery-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Recovery Speed",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "survival-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Survival Expert",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "physique-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Constitution",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "refresh-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Stamina Surge",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sprinter-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Marathon Runner",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "hungerless-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Hunger Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "challenger-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Agitator",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "throttle-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Latent Power",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "potential-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Heroics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "chain-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Burst",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "foray-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Foray",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flayer-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Flayer",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focus-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focus-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "focus-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "focusblaze-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focusstream-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focusfrost-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focusbolt-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focusdragon-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focushandicraft-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focusprecise-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "focusko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Focus",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancer-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancer-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "enhancer-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "enhancerblaze-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancerstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancerfrost-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancerbolt-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancerdragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enhancerhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Power Prolonger",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "gambit-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Punishing Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "gambit-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Punishing Draw",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "gambit-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Punishing Draw",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "gambithandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Punishing Draw",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "gambitko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Punishing Draw",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "gambitironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Punishing Draw",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ko-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ko-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Slugger",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "ko-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Slugger",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "drain-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Stamina Thief",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "drain-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Stamina Thief",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "drain-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Stamina Thief",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "artillery-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Artillery",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "artillery-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Artillery",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "artillery-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Artillery",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "quickswitch-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitch-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "quickswitch-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "quickswitchblaze-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchstream-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchfrost-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchbolt-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchdragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchko-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "quickswitchironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Rapid Morph",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "destroyer-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Partbreaker",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "phoenix-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Coalescence",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ambush-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Ambush",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sane-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Antivirus",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sonorous-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Horn Maestro",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sonorousattack-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Horn Maestro",
+        "level": 2
+      },
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sonorousexpert-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Horn Maestro",
+        "level": 2
+      },
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sonorousdraw-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Horn Maestro",
+        "level": 2
+      },
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sonoroushandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Horn Maestro",
+        "level": 2
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sonorousko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Horn Maestro",
+        "level": 2
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-up-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Charge Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-upattack-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Up",
+        "level": 1
+      },
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-upexpert-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Up",
+        "level": 1
+      },
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-updraw-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Up",
+        "level": 1
+      },
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-uphandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Up",
+        "level": 1
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "charge-upko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Charge Up",
+        "level": 1
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flight-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Airborne",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flightattack-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Airborne",
+        "level": 1
+      },
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flightexpert-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Airborne",
+        "level": 1
+      },
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flightdraw-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Airborne",
+        "level": 1
+      },
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flighthandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Airborne",
+        "level": 1
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "growth-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Self-Improvement",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poison-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisonattack-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisonexpert-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisondraw-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisonhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisonprecise-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Ballistics",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisonko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "poisonironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Poison Duration Up",
+        "level": 1
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ironwall-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ironwall-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Guard",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "ironwall-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "evasion-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Evade Window",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "jumping-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Evade Extender",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "earplugs-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Earplugs",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shield-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shield-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "shield-jewel-iii",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "name": "shieldblaze-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Fire Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shieldstream-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Water Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shieldfrost-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Ice Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shieldbolt-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Thunder Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shielddragon-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Dragon Attack",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shieldhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shieldironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Guard Up",
+        "level": 3
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "sheath-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Quick Sheathe",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "wind-resist-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Windproof",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "footing-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Tremor Resistance",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "brace-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Flinch Free",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "intimidator-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Intimidator",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "gobbler-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Speed Eating",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "magazine-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "magazine-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "magazineattack-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 2
+      },
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "magazineexpert-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 2
+      },
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "magazinedraw-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 2
+      },
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "magazinehandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 2
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "magazineironwall-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Load Shells",
+        "level": 2
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "mirewalker-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Aquatic/Oilsilt Mobility",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "shockproof-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Shock Absorber",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "dive-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Leap of Faith",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "leap-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Jump Master",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "climber-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Cliffhanger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "friendship-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Wide-Range",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "maintenance-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Tool Specialist",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "bomber-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Bombardier",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "fungiform-jewel",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Mushroomancer",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "enduring-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Item Prolonger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "satiated-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Free Meal",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinder-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinder-jewel-ii",
+    "size": 2,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "name": "grinderattack-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      },
+      {
+        "name": "Attack Boost",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinderexpert-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      },
+      {
+        "name": "Critical Eye",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinderdraw-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      },
+      {
+        "name": "Critical Draw",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinderhandicraft-jwl",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      },
+      {
+        "name": "Handicraft",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinderko-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      },
+      {
+        "name": "Slugger",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "grinderironwall-jewel",
+    "size": 3,
+    "skills": [
+      {
+        "name": "Speed Sharpening",
+        "level": 2
+      },
+      {
+        "name": "Guard",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "flash-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Blindsider",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "botany-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Botanist",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "geology-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Geologist",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "specimen-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Entomologist",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "name": "ranger-jewel",
+    "size": 1,
+    "skills": [
+      {
+        "name": "Outdoorsman",
+        "level": 1
+      }
+    ]
+  }
+]

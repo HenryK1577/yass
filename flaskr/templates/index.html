@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Yet another Armor Set Search</title>
+    <link rel="stylesheet" href = "{{url_for('static', filename='css/style.css')}}">
+</head>
+
+<body>
+
+<!-- Skill search bar functionality-->
+<form id = "skill_picker" method="get">
+  <label for="skills">Add skills:</label>
+  <input list="skills_datalist" name="skill_input" id="skill_input" autocomplete="off">
+  <datalist id="skills_datalist"></datalist>
+
+
+  <input type="submit" value = "Submit">
+</form>
+
+<div id = "displayed_skill_field" style = "border: 1px solid #ccc; margin-top: 20px;">
+
+</div>
+
+<form id = "skill_submission_form">
+  <div id="prime_skill_fields"></div>
+  <input type = "hidden" name = "skills_json" id = "skills_json">
+  <button type = "submit">Search!</button>
+</form>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+
+</body>
+</html>
+

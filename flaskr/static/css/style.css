@@ -1,0 +1,18 @@
+
+@keyframes flash-highlight-yellow {
+    0% {background-color: #ffeb3b;}
+    100% {background-color: transparent;}
+}
+
+@keyframes flash-highlight-red {
+    0% {background-color: red;}
+    100% {background-color: transparent;}
+}
+
+.highlighted_yellow{
+    animation: flash-highlight-yellow 0.8s;
+}
+
+.highlighted_red{
+    animation: flash-highlight-red 0.8s;
+}

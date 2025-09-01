@@ -1,0 +1,3808 @@
+[
+  {
+    "name": "marathon-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Marathon Runner",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "marathon-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Marathon Runner",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "marathon-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Marathon Runner",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fitness-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Constitution",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fitness-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Constitution",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fitness-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Constitution",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fitness-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Constitution",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fitness-charm-v",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Constitution",
+        "level": 5
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sheathe-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Quick Sheathe",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sheathe-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Quick Sheathe",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sheathe-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Quick Sheathe",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "challenger-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Agitator",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "challenger-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Agitator",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "unscathed-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Peak Performance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "unscathed-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Peak Performance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "unscathed-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Peak Performance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fury-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Resentment",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fury-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Resentment",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "exploiter-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Weakness Exploit",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "exploiter-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Weakness Exploit",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "power-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Latent Power",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "power-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Latent Power",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "power-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Latent Power",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "mighty-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Maximum Might",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "mighty-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Maximum Might",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "mighty-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Maximum Might",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "surge-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Stamina Surge",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "surge-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Stamina Surge",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "surge-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Stamina Surge",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "defense-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Defense Boost",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "defense-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Defense Boost",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "defense-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Defense Boost",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "defense-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Defense Boost",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "defense-charm-v",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Defense Boost",
+        "level": 5
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blessing-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Divine Blessing",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blessing-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Divine Blessing",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blessing-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Divine Blessing",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "recovery-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Recovery Up",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "recovery-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Recovery Up",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "recovery-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Recovery Up",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "speed-heal-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Recovery Speed",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "speed-heal-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Recovery Speed",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "speed-heal-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Recovery Speed",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "gluttons-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Speed Eating",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "gluttons-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Speed Eating",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "gluttons-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Speed Eating",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "earplugs-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Earplugs",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "earplugs-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Earplugs",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "windproof-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Windproof",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "windproof-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Windproof",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "windproof-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Windproof",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "tremor-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tremor Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "tremor-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tremor Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "tremor-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tremor Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "evasion-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Window",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "evasion-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Window",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "evasion-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Window",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "evasion-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Window",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "leaping-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Extender",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "leaping-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Extender",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "leaping-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Evade Extender",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fire-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Fire Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fire-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Fire Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "fire-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Fire Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "water-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Water Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "water-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Water Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "water-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Water Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "thunder-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Thunder Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "thunder-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Thunder Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "thunder-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Thunder Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "ice-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Ice Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "ice-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Ice Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "ice-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Ice Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "dragon-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Dragon Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "dragon-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Dragon Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "dragon-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Dragon Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blight-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Blight Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blight-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Blight Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "poison-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Poison Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "poison-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Poison Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "poison-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Poison Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "paralysis-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Paralysis Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "paralysis-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Paralysis Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "paralysis-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Paralysis Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sleep-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Sleep Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sleep-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Sleep Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sleep-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Sleep Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "stun-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Stun Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "stun-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Stun Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "stun-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Stun Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blast-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Blast Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blast-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Blast Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "blast-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Blast Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "botany-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Botanist",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "botany-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Botanist",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "botany-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Botanist",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "botany-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Botanist",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "geology-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Geologist",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "geology-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Geologist",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "geology-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Geologist",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "breaker-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Partbreaker",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "breaker-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Partbreaker",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "bombardier-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bombardier",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "bombardier-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bombardier",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "bombardier-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bombardier",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "mushroom-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Mushroomancer",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "mushroom-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Mushroomancer",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "mushroom-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Mushroomancer",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "extension-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Item Prolonger",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "extension-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Item Prolonger",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "extension-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Item Prolonger",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "friendship-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Wide-Range",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "friendship-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Wide-Range",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "friendship-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Wide-Range",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "friendship-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Wide-Range",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "friendship-charm-v",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Wide-Range",
+        "level": 5
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "light-eaters-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Free Meal",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "light-eaters-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Free Meal",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "light-eaters-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Free Meal",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "grit-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Heroics",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "grit-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Heroics",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "grit-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Heroics",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "grit-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Heroics",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "impact-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Flinch Free",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "impact-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Flinch Free",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "impact-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Flinch Free",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "hungerless-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Hunger Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "hungerless-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Hunger Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "hungerless-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Hunger Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "counter-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Counterstrike",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "counter-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Counterstrike",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "counter-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Counterstrike",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "foray-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Foray",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "foray-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Foray",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "phoenix-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Coalescence",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "phoenix-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Coalescence",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "chain-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Burst",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "chain-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Burst",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "counterattack-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Adrenaline Rush",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "counterattack-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Adrenaline Rush",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "counterattack-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Adrenaline Rush",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "descent-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Ambush",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "descent-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Ambush",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "bleed-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bleeding Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "bleed-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bleeding Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "bleed-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bleeding Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "guard-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Iron Skin",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "guard-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Iron Skin",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "guard-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Iron Skin",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "survival-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Survival Expert",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "survival-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Survival Expert",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "survival-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Survival Expert",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "maintenance-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tool Specialist",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "maintenance-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tool Specialist",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "maintenance-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tool Specialist",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "intimidator-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Intimidator",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "intimidator-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Intimidator",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "intimidator-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Intimidator",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "escape-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bind Resistance",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "escape-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bind Resistance",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "escape-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Bind Resistance",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "chainblade-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Flayer",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "chainblade-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Flayer",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "imbibe-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Elemental Absorption",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "imbibe-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Elemental Absorption",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "convert-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Convert Element",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "convert-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Convert Element",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sanity-charm-i",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Antivirus",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sanity-charm-ii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Antivirus",
+        "level": 2
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "sanity-charm-iii",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Antivirus",
+        "level": 3
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "hope-charm",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Self-Improvement",
+        "level": 1
+      },
+      {
+        "name": "Recovery Up",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "maintenance-charm-iv",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Tool Specialist",
+        "level": 4
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "name": "rice-ball-charm",
+    "slots": [
+      0,
+      0,
+      0
+    ],
+    "skills": [
+      {
+        "name": "Rice Ball",
+        "level": 1
+      },
+      {
+        "name": "None",
+        "level": 0
+      },
+      {
+        "name": "None",
+        "level": 0
+      }
+    ]
+  }
+]
